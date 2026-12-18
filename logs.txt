@@ -2118,3 +2118,9 @@ credits depleted
 2026-12-17 12:13:36,808 - INFO - Facebook response body: {"id":"122222207402780724","post_id":"575599462304325_122222207426780724"}
 2026-12-17 12:13:36,808 - INFO - Facebook post successful! Post ID: 122222207402780724
 2026-12-17 12:13:36,809 - INFO - Finished daily posts at 2026-12-17 12:13:36.809776
+2026-12-18 17:23:13,990 - INFO - Starting friday posts at 2026-12-18 17:23:13.990282
+2026-12-18 17:23:13,995 - INFO - Posting to Facebook. URL: https://graph.facebook.com/v22.0/575599462304325/photos | Has image: True
+2026-12-18 17:23:19,320 - INFO - Facebook response status: 200
+2026-12-18 17:23:19,320 - INFO - Facebook response body: {"id":"122222361896780724","post_id":"575599462304325_122222361920780724"}
+2026-12-18 17:23:19,320 - INFO - Facebook post successful! Post ID: 122222361896780724
+2026-12-18 17:23:19,322 - INFO - Finished friday posts at 2026-12-18 17:23:19.322558
